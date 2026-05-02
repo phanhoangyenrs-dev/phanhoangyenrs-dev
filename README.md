@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 - Data Analytics
 
 # To achieve my goals:
-- 🌱 I’m currently learning SQL, statistics, research methods, and data analysis tools.
+- 🌱 I’m currently revising SQL, statistics, research methods, and data analysis skills.
 - 👯 I’m looking to collaborate on research projects, business datasets, and educational initiatives.
 - 🤔 I’m looking for help with advanced analytics, academic publishing, and PhD preparation.
 - 💬 Ask me about international business, teaching, productivity systems, and learning strategy.
